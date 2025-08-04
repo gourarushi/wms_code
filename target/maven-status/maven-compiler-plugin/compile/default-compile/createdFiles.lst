@@ -1,0 +1,9 @@
+com\example\picking\Stock.class
+com\example\picking\PickProcessChain.class
+com\example\picking\PickProcessHandler.class
+com\example\picking\Article.class
+com\example\picking\CarrierUnit.class
+com\example\picking\CarrierType.class
+com\example\picking\Reservation.class
+com\example\picking\AbstractPickProcessHandler.class
+com\example\picking\ItemCheckHandler.class
